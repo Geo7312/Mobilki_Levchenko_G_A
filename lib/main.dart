@@ -15,7 +15,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const MyHomePage(title: 'Флаттер Демо Пейдж йо-мойо'),
+      home: const MyHomePage(title: 'Флаттерр Демо Пейдж йо-мойо'),
     );
   }
 }
