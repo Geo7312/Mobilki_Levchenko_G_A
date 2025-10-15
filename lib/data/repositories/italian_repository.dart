@@ -34,7 +34,6 @@ class ItalianRepository extends ApiInterface {
     }
   }
 
-  // Fallback на случай если JSON не загрузится
   List<CardData>? _getFallbackData(String? q) {
     final fallbackJson = {
       "data": [
