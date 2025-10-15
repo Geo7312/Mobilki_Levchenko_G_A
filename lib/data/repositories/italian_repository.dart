@@ -1,5 +1,3 @@
-import 'package:dio/dio.dart';
-import 'package:pretty_dio_logger/pretty_dio_logger.dart';
 import 'package:mobilki/data/dtos/characters_dto.dart';
 import 'package:mobilki/data/mappers/characters_mapper.dart';
 import 'package:mobilki/data/repositories/api_interface.dart';
@@ -8,11 +6,6 @@ import 'dart:convert';
 import 'package:flutter/services.dart';
 
 class ItalianRepository extends ApiInterface {
-  static final Dio _dio = Dio()
-    ..interceptors.add(PrettyDioLogger(
-      requestHeader: true,
-      requestBody: true,
-    ));
 
   @override
   Future<List<CardData>?> loadData({

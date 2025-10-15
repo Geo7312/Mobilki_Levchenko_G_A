@@ -12,15 +12,6 @@ extension CharacterDataDtoToModel on CharacterData {
     icon: _getIconByCategory(category),
   );
 
-  String _makeDescriptionText(String? born, String? died) {
-    return born != null && died != null
-        ? '$born - $died'
-        : born != null
-        ? 'born: $born'
-        : died != null
-        ? 'died: $died'
-        : '';
-  }
 
   IconData _getIconByCategory(String? category) {
     switch (category) {
