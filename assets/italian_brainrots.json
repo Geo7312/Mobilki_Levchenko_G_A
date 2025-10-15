@@ -1,0 +1,74 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "name": "Trippa Troppa Tralala Liri Lirà Tung Tung Sahur Boneca Tung Tung Tralalelo Trippi Troppa Crocodina",
+      "description": "чел ты...",
+      "image": "https://static.animalbrainrot.com/images/Trippa%20Troppa.webp",
+      "category": "legendary"
+    },
+    {
+      "id": "2",
+      "name": "Tralalero Tralala",
+      "description": "чел ты...",
+      "image": "https://static.animalbrainrot.com/images/Tralalero%20Tralala.webp",
+      "category": "mammal"
+    },
+    {
+      "id": "3",
+      "name": "Bombardiro Crocodillo",
+      "description": "чел ты...",
+      "image": "https://static.animalbrainrot.com/images/Bombardino%20Crocodillo.webp",
+      "category": "hybrid"
+    },
+    {
+      "id": "4",
+      "name": "Tung Tung Tung Sahur",
+      "description": "чел ты...",
+      "image": "https://static.animalbrainrot.com/images/Tung%20Tung%20Tung%20Sahur.webp",
+      "category": "mysterious"
+    },
+    {
+      "id": "5",
+      "name": "Glorbo Fruttodrillo",
+      "description": "чел ты...",
+      "image": "https://static.animalbrainrot.com/images/Glorbo%20Fruttodrillo.webp",
+      "category": "hybrid"
+    },
+    {
+      "id": "6",
+      "name": "Brr Brr Patapim",
+      "description": "чел ты...",
+      "image": "https://static.animalbrainrot.com/images/Brr%20Brr%20Patapim.webp",
+      "category": "plant-animal"
+    },
+    {
+      "id": "7",
+      "name": "Boneca Ambalabu",
+      "description": "чел ты...",
+      "image": "https://static.animalbrainrot.com/images/Boneca%20Ambalabu.webp",
+      "category": "mysterious"
+    },
+    {
+      "id": "8",
+      "name": "Spijuniro Golubiro",
+      "description": "чел ты...",
+      "image": "https://static.animalbrainrot.com/images/Spijuniro%20Golubiro.webp",
+      "category": "bird"
+    },
+    {
+      "id": "9",
+      "name": "Makakini Bananini",
+      "description": "чел ты...",
+      "image": "https://static.animalbrainrot.com/images/Makakini_Bananini.webp",
+      "category": "hybrid"
+    },
+    {
+      "id": "10",
+      "name": "Pot Hotspot",
+      "description": "чел ты...",
+      "image": "https://static.animalbrainrot.com/images/Pot%20Hotspot.webp",
+      "category": "digital"
+    }
+  ]
+}

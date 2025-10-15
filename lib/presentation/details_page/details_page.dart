@@ -30,8 +30,8 @@ class DetailsPage extends StatelessWidget {
           ),
           Padding(
             padding: const EdgeInsets.only(top: 100.0),
-            child: Center(child: Text('Зачем ты открываешь карточки...')),
-          ),
+            child: Center(child: Text('SHUUUUUUUUUUUUUUUU')),
+          )
         ],
       ),
     );
